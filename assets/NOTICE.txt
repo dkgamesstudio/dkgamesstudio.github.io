@@ -1,0 +1,4 @@
+DK Display Bold is a local adaptation of Fredoka Bold, weight 700, width 100.
+Source https://github.com/google/fonts/tree/main/ofl/fredoka
+The modified font uses Fredoka's breve, dot and cedilla for Ğğ İ Şş and adds
+a drawn Turkish lira sign. The original copyright and license are in OFL.txt.
